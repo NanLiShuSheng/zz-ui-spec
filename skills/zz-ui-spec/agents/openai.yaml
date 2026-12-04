@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI规范"
+  short_description: "统一 UI 稿尺寸、排版与页面结构并转换为项目代码"
+  default_prompt: "Use $zz-ui-spec to convert the UI handoff into page code using the project-wide UI specification."
